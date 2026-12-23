@@ -37,9 +37,9 @@ Java·Spring으로 백엔드를 만드는 개발자입니다. 메시지 전달 �
 ## 최근 글
 
 <!-- recent-posts:start -->
+- [API Gateway를 건너뛰는 길과 Gateway가 멈췄을 때: 네트워크 정책·교체 순간의 502·우회 경로](https://blog.baekchan.com/post/api-gateway를-건너뛰는-길과-gateway가-멈췄을-때-네트워크-정책교체-순간의-502우회-경로) <sub>2026-12-21</sub>
+- [요청 제한은 API Gateway와 서비스 중 어디에 둘까? 클라이언트별 한도·방문자 주소 판별·거절 뒤 멈춘 연결](https://blog.baekchan.com/post/요청-제한은-api-gateway와-서비스-중-어디에-둘까-클라이언트별-한도방문자-주소-판별거절-뒤-멈춘-연결) <sub>2026-12-21</sub>
+- [API Gateway에 두 번째 서비스를 붙이면 무엇을 정해야 할까? Host 라우팅·토큰 대상·공개 경로 위임·서비스 간 격리](https://blog.baekchan.com/post/api-gateway에-두-번째-서비스를-붙이면-무엇을-정해야-할까-host-라우팅토큰-대상공개-경로-위임서비스-간-격리) <sub>2026-12-21</sub>
 - [글 상세에 Redis 캐시를 넣었다가 다시 껐다: 세대 번호 무효화와 운영 측정](https://blog.baekchan.com/post/글-상세에-redis-캐시를-넣었다가-다시-껐다-세대-번호-무효화와-운영-측정) <sub>2026-11-24</sub>
 - [Redis 개선안을 운영에 넣고 다시 쟀다: Lua 스크립트, 트랜잭션 밖 호출, volatile-ttl](https://blog.baekchan.com/post/redis-개선안을-운영에-넣고-다시-쟀다-lua-스크립트-트랜잭션-밖-호출-volatile-ttl) <sub>2026-11-21</sub>
-- [Redis가 죽거나 느리거나 꽉 차면 조회수는 어떻게 될까? 장애·재시작·메모리·네트워크 실험](https://blog.baekchan.com/post/redis가-죽거나-느리거나-꽉-차면-조회수는-어떻게-될까-장애재시작메모리네트워크-실험) <sub>2026-11-21</sub>
-- [AI 공급자가 실패하면 다시 보낼까? 재시도·Circuit Breaker·Bulkhead를 실험하고 운영에 붙이기](https://blog.baekchan.com/post/ai-공급자가-실패하면-다시-보낼까-재시도circuit-breakerbulkhead를-실험하고-운영에-붙이기) <sub>2026-11-21</sub>
-- [인기 글에 Redis가 필요했을까? 조회수 중복 제거를 Redis로 옮기고 PostgreSQL 세 방식과 다시 잰 기록](https://blog.baekchan.com/post/인기-글에-redis가-필요했을까-조회수-중복-제거를-redis로-옮기고-postgresql-세-방식과-다시-잰-기록) <sub>2026-11-21</sub>
 <!-- recent-posts:end -->
